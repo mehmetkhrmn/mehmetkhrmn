@@ -29,8 +29,10 @@ I enjoy learning by building projects and exploring how intelligent systems can 
 ### Programming Languages
 
 * Go
+* Rust
 * Java
 * Python
+* TypeScript
 * SQL
 
 ### Backend & Systems
@@ -51,7 +53,24 @@ I enjoy learning by building projects and exploring how intelligent systems can 
 
 ---
 
-## 📌 Featured Project
+## 📌 Featured Projects
+
+### 📋 Tuckler
+
+An offline, privacy-first **clipboard manager for Windows 11**, built with **Rust, Tauri and Svelte**.
+
+It keeps everything you copy and brings it back through a radial menu opened with a hotkey. Copies are sorted into smart categories and into topics found by a small **on-device model**; nothing ever leaves the PC.
+
+**What I worked on:**
+
+* Rust backend with an encrypted SQLite history
+* On-device text classification (no network)
+* Radial menu UI with Svelte 5 and Tauri 2
+* Secret detection so passwords are never stored
+* CI release pipeline with GitHub Releases and a winget package
+* Project website with English and Turkish
+
+🔗 [tuckler.dev](https://tuckler.dev) · [Source](https://github.com/mehmetkhrmn/tuckler)
 
 ### 🎫 Ticket Management System
 
